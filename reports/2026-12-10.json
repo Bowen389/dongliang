@@ -1,0 +1,1631 @@
+{
+  "date": "2026-12-10",
+  "universe_size": 969,
+  "coverage": {
+    "scanned": 960,
+    "excluded": 2,
+    "inactive_or_missing_today": 0,
+    "missing_history": 1,
+    "excluded_inactive_history": 6,
+    "missing_history_details": [
+      {
+        "code": "002388",
+        "dates": [
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21"
+        ]
+      }
+    ]
+  },
+  "status": "partial",
+  "market_gate": {
+    "source": "Sina CSI300 daily",
+    "close": 4016.948,
+    "ma20": 4001.94215,
+    "allow": true
+  },
+  "strategies": {
+    "champion": {
+      "technical_candidates": [
+        {
+          "code": "603027",
+          "name": "千禾味业",
+          "gain": 0.10057471264367823,
+          "volume_ratio_5": 4.520285524908311,
+          "volume_ratio_60": 4.986183346017394,
+          "amount_cny": 567405362.0,
+          "close": 7.66,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "gain": 0.10007304601899203,
+          "volume_ratio_5": 2.5948161494123756,
+          "volume_ratio_60": 2.888807511465384,
+          "amount_cny": 1542662089.0,
+          "close": 60.24,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600258",
+          "name": "首旅酒店",
+          "gain": 0.05765124555160139,
+          "volume_ratio_5": 2.1997555114354097,
+          "volume_ratio_60": 2.5007180105829296,
+          "amount_cny": 699003936.0,
+          "close": 14.86,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600436",
+          "name": "片仔癀",
+          "gain": 0.05580029368575645,
+          "volume_ratio_5": 2.189557574677292,
+          "volume_ratio_60": 2.5927350150414874,
+          "amount_cny": 1094973359.0,
+          "close": 143.8,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "next_open_watchlist": [
+        {
+          "code": "603027",
+          "name": "千禾味业",
+          "gain": 0.10057471264367823,
+          "volume_ratio_5": 4.520285524908311,
+          "volume_ratio_60": 4.986183346017394,
+          "amount_cny": 567405362.0,
+          "close": 7.66,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "gain": 0.10007304601899203,
+          "volume_ratio_5": 2.5948161494123756,
+          "volume_ratio_60": 2.888807511465384,
+          "amount_cny": 1542662089.0,
+          "close": 60.24,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600258",
+          "name": "首旅酒店",
+          "gain": 0.05765124555160139,
+          "volume_ratio_5": 2.1997555114354097,
+          "volume_ratio_60": 2.5007180105829296,
+          "amount_cny": 699003936.0,
+          "close": 14.86,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600436",
+          "name": "片仔癀",
+          "gain": 0.05580029368575645,
+          "volume_ratio_5": 2.189557574677292,
+          "volume_ratio_60": 2.5927350150414874,
+          "amount_cny": 1094973359.0,
+          "close": 143.8,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "opening_gap_range": [
+        -0.04,
+        0.05
+      ],
+      "max_positions": 5,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "close"
+    },
+    "optimized_a": {
+      "technical_candidates": [
+        {
+          "code": "603027",
+          "name": "千禾味业",
+          "gain": 0.10057471264367823,
+          "volume_ratio_5": 4.520285524908311,
+          "volume_ratio_60": 4.986183346017394,
+          "amount_cny": 567405362.0,
+          "close": 7.66,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "gain": 0.10007304601899203,
+          "volume_ratio_5": 2.5948161494123756,
+          "volume_ratio_60": 2.888807511465384,
+          "amount_cny": 1542662089.0,
+          "close": 60.24,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600258",
+          "name": "首旅酒店",
+          "gain": 0.05765124555160139,
+          "volume_ratio_5": 2.1997555114354097,
+          "volume_ratio_60": 2.5007180105829296,
+          "amount_cny": 699003936.0,
+          "close": 14.86,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600436",
+          "name": "片仔癀",
+          "gain": 0.05580029368575645,
+          "volume_ratio_5": 2.189557574677292,
+          "volume_ratio_60": 2.5927350150414874,
+          "amount_cny": 1094973359.0,
+          "close": 143.8,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "gain": 0.09983221476510074,
+          "volume_ratio_5": 1.1855614114813435,
+          "volume_ratio_60": 2.340820267880692,
+          "amount_cny": 619891899.84,
+          "close": 13.11,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "003010",
+          "name": "若羽臣",
+          "gain": 0.07528641571194772,
+          "volume_ratio_5": 1.5287684003987225,
+          "volume_ratio_60": 2.666762432800318,
+          "amount_cny": 577262410.26,
+          "close": 32.85,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603737",
+          "name": "三棵树",
+          "gain": 0.0732323232323231,
+          "volume_ratio_5": 1.973095000442771,
+          "volume_ratio_60": 2.0000506697417815,
+          "amount_cny": 405473626.0,
+          "close": 25.5,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "gain": 0.0726978998384491,
+          "volume_ratio_5": 0.8719656179123159,
+          "volume_ratio_60": 1.7203293434573417,
+          "amount_cny": 3992072827.02,
+          "close": 6.64,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000568",
+          "name": "泸州老窖",
+          "gain": 0.04645892351274772,
+          "volume_ratio_5": 1.167880166790363,
+          "volume_ratio_60": 1.6661989466389462,
+          "amount_cny": 2090109073.31,
+          "close": 92.35,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603477",
+          "name": "巨星农牧",
+          "gain": 0.045482110369921225,
+          "volume_ratio_5": 1.4735262539438134,
+          "volume_ratio_60": 1.8004442685637891,
+          "amount_cny": 356568226.0,
+          "close": 17.24,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603486",
+          "name": "科沃斯",
+          "gain": 0.04366972477064235,
+          "volume_ratio_5": 1.2509685419703298,
+          "volume_ratio_60": 2.350253717925154,
+          "amount_cny": 750350635.0,
+          "close": 56.88,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600754",
+          "name": "锦江酒店",
+          "gain": 0.042001787310098404,
+          "volume_ratio_5": 1.4845167368144883,
+          "volume_ratio_60": 1.993672347124942,
+          "amount_cny": 490962683.0,
+          "close": 23.32,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002557",
+          "name": "洽洽食品",
+          "gain": 0.035150968904912094,
+          "volume_ratio_5": 1.4475752633554633,
+          "volume_ratio_60": 2.5595475883758723,
+          "amount_cny": 484594275.35,
+          "close": 22.97,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "605499",
+          "name": "东鹏饮料",
+          "gain": 0.033249370277078194,
+          "volume_ratio_5": 1.22108475816524,
+          "volume_ratio_60": 1.7454382238207167,
+          "amount_cny": 1018191359.0,
+          "close": 123.06,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002568",
+          "name": "百润股份",
+          "gain": 0.03186022610483019,
+          "volume_ratio_5": 1.1045653514584253,
+          "volume_ratio_60": 2.2471964784939904,
+          "amount_cny": 515398672.36,
+          "close": 20.08,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000902",
+          "name": "新洋丰",
+          "gain": 0.030384875084402463,
+          "volume_ratio_5": 1.3866442551283849,
+          "volume_ratio_60": 1.905855003933897,
+          "amount_cny": 303289960.28,
+          "close": 15.26,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000858",
+          "name": "五 粮 液",
+          "gain": 0.029090909090909056,
+          "volume_ratio_5": 1.3725551627188173,
+          "volume_ratio_60": 1.8420977612023555,
+          "amount_cny": 3594215356.07,
+          "close": 79.24,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600132",
+          "name": "重庆啤酒",
+          "gain": 0.021335168616655187,
+          "volume_ratio_5": 0.9648301596126967,
+          "volume_ratio_60": 1.847845827155895,
+          "amount_cny": 311213854.0,
+          "close": 44.52,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000895",
+          "name": "双汇发展",
+          "gain": 0.02034023668639051,
+          "volume_ratio_5": 1.6504327407722033,
+          "volume_ratio_60": 1.774938333982044,
+          "amount_cny": 590628309.25,
+          "close": 27.59,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600583",
+          "name": "海油工程",
+          "gain": 0.016901408450704203,
+          "volume_ratio_5": 1.4453630814197045,
+          "volume_ratio_60": 1.817318345820844,
+          "amount_cny": 536806231.0,
+          "close": 7.22,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600566",
+          "name": "济川药业",
+          "gain": 0.014930015552099718,
+          "volume_ratio_5": 1.2650366325245357,
+          "volume_ratio_60": 1.6236460026132349,
+          "amount_cny": 407792805.0,
+          "close": 32.63,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600009",
+          "name": "上海机场",
+          "gain": 0.014586709886547755,
+          "volume_ratio_5": 1.2048294102532031,
+          "volume_ratio_60": 1.5846398172797378,
+          "amount_cny": 384116493.0,
+          "close": 25.04,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "gain": 0.005940594059405946,
+          "volume_ratio_5": 1.1929133289553775,
+          "volume_ratio_60": 6.460693160815894,
+          "amount_cny": 10763468635.48,
+          "close": 25.4,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603009",
+          "name": "北特科技",
+          "gain": 0.0005741352088415308,
+          "volume_ratio_5": 0.8756471981597242,
+          "volume_ratio_60": 1.9233682808327515,
+          "amount_cny": 1388327394.0,
+          "close": 69.71,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000799",
+          "name": "酒鬼酒",
+          "gain": 0.10015698587127142,
+          "volume_ratio_5": 2.5113640952758765,
+          "volume_ratio_60": 3.6913813579514856,
+          "amount_cny": 726192558.47,
+          "close": 35.04,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002354",
+          "name": "天娱数科",
+          "gain": 0.10015408320493058,
+          "volume_ratio_5": 2.978257553324669,
+          "volume_ratio_60": 1.5753427311244255,
+          "amount_cny": 2687980490.79,
+          "close": 7.14,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "gain": 0.0998498498498499,
+          "volume_ratio_5": 2.075919204036901,
+          "volume_ratio_60": 2.8235452220349035,
+          "amount_cny": 2303830342.0,
+          "close": 29.3,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603260",
+          "name": "合盛硅业",
+          "gain": 0.06685126582278467,
+          "volume_ratio_5": 2.97791992891868,
+          "volume_ratio_60": 3.302842732408727,
+          "amount_cny": 755201524.0,
+          "close": 26.97,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "gain": 0.05928698050029535,
+          "volume_ratio_5": 2.83609244395351,
+          "volume_ratio_60": 2.997824801190008,
+          "amount_cny": 2519634342.0,
+          "close": 53.78,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002119",
+          "name": "康强电子",
+          "gain": 0.05894308943089421,
+          "volume_ratio_5": 2.199699392939356,
+          "volume_ratio_60": 1.695020645524376,
+          "amount_cny": 1536108107.65,
+          "close": 20.84,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "000592",
+          "name": "平潭发展",
+          "gain": 0.05311077389984842,
+          "volume_ratio_5": 2.5963019562548286,
+          "volume_ratio_60": 1.620154692486719,
+          "amount_cny": 2545691816.35,
+          "close": 6.94,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "gain": 0.05033238366571702,
+          "volume_ratio_5": 2.2661285906205006,
+          "volume_ratio_60": 1.7331677888663772,
+          "amount_cny": 605496902.0,
+          "close": 11.06,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603031",
+          "name": "安孚科技",
+          "gain": 0.050000000000000044,
+          "volume_ratio_5": 2.230434072002541,
+          "volume_ratio_60": 2.8657318361823805,
+          "amount_cny": 718565240.0,
+          "close": 27.09,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002421",
+          "name": "达实智能",
+          "gain": 0.048327137546468446,
+          "volume_ratio_5": 2.815562591983031,
+          "volume_ratio_60": 1.6181621233204753,
+          "amount_cny": 828746874.17,
+          "close": 2.82,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600482",
+          "name": "中国动力",
+          "gain": 0.04830421377183969,
+          "volume_ratio_5": 2.374326779084886,
+          "volume_ratio_60": 1.9307030057991414,
+          "amount_cny": 910354200.0,
+          "close": 30.6,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603589",
+          "name": "口子窖",
+          "gain": 0.04781341107871717,
+          "volume_ratio_5": 2.2449633866611878,
+          "volume_ratio_60": 3.0372608158986494,
+          "amount_cny": 382626080.0,
+          "close": 17.97,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600085",
+          "name": "同仁堂",
+          "gain": 0.04351464435146446,
+          "volume_ratio_5": 3.000868374422654,
+          "volume_ratio_60": 3.6034742156698654,
+          "amount_cny": 639812158.0,
+          "close": 24.94,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603345",
+          "name": "安井食品",
+          "gain": 0.03982777179763164,
+          "volume_ratio_5": 1.722469529917885,
+          "volume_ratio_60": 1.4823936255397567,
+          "amount_cny": 749223100.0,
+          "close": 96.6,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "000596",
+          "name": "古井贡酒",
+          "gain": 0.036774363015497746,
+          "volume_ratio_5": 1.222835838214175,
+          "volume_ratio_60": 1.4780792407288184,
+          "amount_cny": 819853008.59,
+          "close": 118.41,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600114",
+          "name": "东睦股份",
+          "gain": 0.033138401559454245,
+          "volume_ratio_5": 2.4789339457852346,
+          "volume_ratio_60": 3.1975403159659153,
+          "amount_cny": 1005459911.0,
+          "close": 21.2,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601696",
+          "name": "中银证券",
+          "gain": 0.031991744066047545,
+          "volume_ratio_5": 2.9777578808606755,
+          "volume_ratio_60": 2.5849805448358834,
+          "amount_cny": 574073618.0,
+          "close": 10.0,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601717",
+          "name": "中创智领",
+          "gain": 0.02871410736579283,
+          "volume_ratio_5": 1.7556089779719455,
+          "volume_ratio_60": 1.4600956152372009,
+          "amount_cny": 428955172.0,
+          "close": 16.48,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "603939",
+          "name": "益丰药房",
+          "gain": 0.0103719599427754,
+          "volume_ratio_5": 1.186150248322811,
+          "volume_ratio_60": 1.4831678147788825,
+          "amount_cny": 537014484.0,
+          "close": 28.25,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600285",
+          "name": "羚锐制药",
+          "gain": 0.006971340046475483,
+          "volume_ratio_5": 1.0566663146223085,
+          "volume_ratio_60": 1.3696030998753776,
+          "amount_cny": 393163181.0,
+          "close": 26.0,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600600",
+          "name": "青岛啤酒",
+          "gain": 0.002379738228794892,
+          "volume_ratio_5": 0.835662767653063,
+          "volume_ratio_60": 1.394508317366818,
+          "amount_cny": 492420658.0,
+          "close": 58.97,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        }
+      ],
+      "next_open_watchlist": [
+        {
+          "code": "603027",
+          "name": "千禾味业",
+          "gain": 0.10057471264367823,
+          "volume_ratio_5": 4.520285524908311,
+          "volume_ratio_60": 4.986183346017394,
+          "amount_cny": 567405362.0,
+          "close": 7.66,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603662",
+          "name": "柯力传感",
+          "gain": 0.10007304601899203,
+          "volume_ratio_5": 2.5948161494123756,
+          "volume_ratio_60": 2.888807511465384,
+          "amount_cny": 1542662089.0,
+          "close": 60.24,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600258",
+          "name": "首旅酒店",
+          "gain": 0.05765124555160139,
+          "volume_ratio_5": 2.1997555114354097,
+          "volume_ratio_60": 2.5007180105829296,
+          "amount_cny": 699003936.0,
+          "close": 14.86,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600436",
+          "name": "片仔癀",
+          "gain": 0.05580029368575645,
+          "volume_ratio_5": 2.189557574677292,
+          "volume_ratio_60": 2.5927350150414874,
+          "amount_cny": 1094973359.0,
+          "close": 143.8,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "gain": 0.09983221476510074,
+          "volume_ratio_5": 1.1855614114813435,
+          "volume_ratio_60": 2.340820267880692,
+          "amount_cny": 619891899.84,
+          "close": 13.11,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "003010",
+          "name": "若羽臣",
+          "gain": 0.07528641571194772,
+          "volume_ratio_5": 1.5287684003987225,
+          "volume_ratio_60": 2.666762432800318,
+          "amount_cny": 577262410.26,
+          "close": 32.85,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603737",
+          "name": "三棵树",
+          "gain": 0.0732323232323231,
+          "volume_ratio_5": 1.973095000442771,
+          "volume_ratio_60": 2.0000506697417815,
+          "amount_cny": 405473626.0,
+          "close": 25.5,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "gain": 0.0726978998384491,
+          "volume_ratio_5": 0.8719656179123159,
+          "volume_ratio_60": 1.7203293434573417,
+          "amount_cny": 3992072827.02,
+          "close": 6.64,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000568",
+          "name": "泸州老窖",
+          "gain": 0.04645892351274772,
+          "volume_ratio_5": 1.167880166790363,
+          "volume_ratio_60": 1.6661989466389462,
+          "amount_cny": 2090109073.31,
+          "close": 92.35,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603477",
+          "name": "巨星农牧",
+          "gain": 0.045482110369921225,
+          "volume_ratio_5": 1.4735262539438134,
+          "volume_ratio_60": 1.8004442685637891,
+          "amount_cny": 356568226.0,
+          "close": 17.24,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603486",
+          "name": "科沃斯",
+          "gain": 0.04366972477064235,
+          "volume_ratio_5": 1.2509685419703298,
+          "volume_ratio_60": 2.350253717925154,
+          "amount_cny": 750350635.0,
+          "close": 56.88,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600754",
+          "name": "锦江酒店",
+          "gain": 0.042001787310098404,
+          "volume_ratio_5": 1.4845167368144883,
+          "volume_ratio_60": 1.993672347124942,
+          "amount_cny": 490962683.0,
+          "close": 23.32,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002557",
+          "name": "洽洽食品",
+          "gain": 0.035150968904912094,
+          "volume_ratio_5": 1.4475752633554633,
+          "volume_ratio_60": 2.5595475883758723,
+          "amount_cny": 484594275.35,
+          "close": 22.97,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "605499",
+          "name": "东鹏饮料",
+          "gain": 0.033249370277078194,
+          "volume_ratio_5": 1.22108475816524,
+          "volume_ratio_60": 1.7454382238207167,
+          "amount_cny": 1018191359.0,
+          "close": 123.06,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002568",
+          "name": "百润股份",
+          "gain": 0.03186022610483019,
+          "volume_ratio_5": 1.1045653514584253,
+          "volume_ratio_60": 2.2471964784939904,
+          "amount_cny": 515398672.36,
+          "close": 20.08,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000902",
+          "name": "新洋丰",
+          "gain": 0.030384875084402463,
+          "volume_ratio_5": 1.3866442551283849,
+          "volume_ratio_60": 1.905855003933897,
+          "amount_cny": 303289960.28,
+          "close": 15.26,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000858",
+          "name": "五 粮 液",
+          "gain": 0.029090909090909056,
+          "volume_ratio_5": 1.3725551627188173,
+          "volume_ratio_60": 1.8420977612023555,
+          "amount_cny": 3594215356.07,
+          "close": 79.24,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600132",
+          "name": "重庆啤酒",
+          "gain": 0.021335168616655187,
+          "volume_ratio_5": 0.9648301596126967,
+          "volume_ratio_60": 1.847845827155895,
+          "amount_cny": 311213854.0,
+          "close": 44.52,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000895",
+          "name": "双汇发展",
+          "gain": 0.02034023668639051,
+          "volume_ratio_5": 1.6504327407722033,
+          "volume_ratio_60": 1.774938333982044,
+          "amount_cny": 590628309.25,
+          "close": 27.59,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600583",
+          "name": "海油工程",
+          "gain": 0.016901408450704203,
+          "volume_ratio_5": 1.4453630814197045,
+          "volume_ratio_60": 1.817318345820844,
+          "amount_cny": 536806231.0,
+          "close": 7.22,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600566",
+          "name": "济川药业",
+          "gain": 0.014930015552099718,
+          "volume_ratio_5": 1.2650366325245357,
+          "volume_ratio_60": 1.6236460026132349,
+          "amount_cny": 407792805.0,
+          "close": 32.63,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "600009",
+          "name": "上海机场",
+          "gain": 0.014586709886547755,
+          "volume_ratio_5": 1.2048294102532031,
+          "volume_ratio_60": 1.5846398172797378,
+          "amount_cny": 384116493.0,
+          "close": 25.04,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "gain": 0.005940594059405946,
+          "volume_ratio_5": 1.1929133289553775,
+          "volume_ratio_60": 6.460693160815894,
+          "amount_cny": 10763468635.48,
+          "close": 25.4,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603009",
+          "name": "北特科技",
+          "gain": 0.0005741352088415308,
+          "volume_ratio_5": 0.8756471981597242,
+          "volume_ratio_60": 1.9233682808327515,
+          "amount_cny": 1388327394.0,
+          "close": 69.71,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "000799",
+          "name": "酒鬼酒",
+          "gain": 0.10015698587127142,
+          "volume_ratio_5": 2.5113640952758765,
+          "volume_ratio_60": 3.6913813579514856,
+          "amount_cny": 726192558.47,
+          "close": 35.04,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002354",
+          "name": "天娱数科",
+          "gain": 0.10015408320493058,
+          "volume_ratio_5": 2.978257553324669,
+          "volume_ratio_60": 1.5753427311244255,
+          "amount_cny": 2687980490.79,
+          "close": 7.14,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "gain": 0.0998498498498499,
+          "volume_ratio_5": 2.075919204036901,
+          "volume_ratio_60": 2.8235452220349035,
+          "amount_cny": 2303830342.0,
+          "close": 29.3,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603260",
+          "name": "合盛硅业",
+          "gain": 0.06685126582278467,
+          "volume_ratio_5": 2.97791992891868,
+          "volume_ratio_60": 3.302842732408727,
+          "amount_cny": 755201524.0,
+          "close": 26.97,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601888",
+          "name": "中国中免",
+          "gain": 0.05928698050029535,
+          "volume_ratio_5": 2.83609244395351,
+          "volume_ratio_60": 2.997824801190008,
+          "amount_cny": 2519634342.0,
+          "close": 53.78,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002119",
+          "name": "康强电子",
+          "gain": 0.05894308943089421,
+          "volume_ratio_5": 2.199699392939356,
+          "volume_ratio_60": 1.695020645524376,
+          "amount_cny": 1536108107.65,
+          "close": 20.84,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "000592",
+          "name": "平潭发展",
+          "gain": 0.05311077389984842,
+          "volume_ratio_5": 2.5963019562548286,
+          "volume_ratio_60": 1.620154692486719,
+          "amount_cny": 2545691816.35,
+          "close": 6.94,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603122",
+          "name": "合富中国",
+          "gain": 0.05033238366571702,
+          "volume_ratio_5": 2.2661285906205006,
+          "volume_ratio_60": 1.7331677888663772,
+          "amount_cny": 605496902.0,
+          "close": 11.06,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603031",
+          "name": "安孚科技",
+          "gain": 0.050000000000000044,
+          "volume_ratio_5": 2.230434072002541,
+          "volume_ratio_60": 2.8657318361823805,
+          "amount_cny": 718565240.0,
+          "close": 27.09,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002421",
+          "name": "达实智能",
+          "gain": 0.048327137546468446,
+          "volume_ratio_5": 2.815562591983031,
+          "volume_ratio_60": 1.6181621233204753,
+          "amount_cny": 828746874.17,
+          "close": 2.82,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600482",
+          "name": "中国动力",
+          "gain": 0.04830421377183969,
+          "volume_ratio_5": 2.374326779084886,
+          "volume_ratio_60": 1.9307030057991414,
+          "amount_cny": 910354200.0,
+          "close": 30.6,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603589",
+          "name": "口子窖",
+          "gain": 0.04781341107871717,
+          "volume_ratio_5": 2.2449633866611878,
+          "volume_ratio_60": 3.0372608158986494,
+          "amount_cny": 382626080.0,
+          "close": 17.97,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600085",
+          "name": "同仁堂",
+          "gain": 0.04351464435146446,
+          "volume_ratio_5": 3.000868374422654,
+          "volume_ratio_60": 3.6034742156698654,
+          "amount_cny": 639812158.0,
+          "close": 24.94,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603345",
+          "name": "安井食品",
+          "gain": 0.03982777179763164,
+          "volume_ratio_5": 1.722469529917885,
+          "volume_ratio_60": 1.4823936255397567,
+          "amount_cny": 749223100.0,
+          "close": 96.6,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "000596",
+          "name": "古井贡酒",
+          "gain": 0.036774363015497746,
+          "volume_ratio_5": 1.222835838214175,
+          "volume_ratio_60": 1.4780792407288184,
+          "amount_cny": 819853008.59,
+          "close": 118.41,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600114",
+          "name": "东睦股份",
+          "gain": 0.033138401559454245,
+          "volume_ratio_5": 2.4789339457852346,
+          "volume_ratio_60": 3.1975403159659153,
+          "amount_cny": 1005459911.0,
+          "close": 21.2,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601696",
+          "name": "中银证券",
+          "gain": 0.031991744066047545,
+          "volume_ratio_5": 2.9777578808606755,
+          "volume_ratio_60": 2.5849805448358834,
+          "amount_cny": 574073618.0,
+          "close": 10.0,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "601717",
+          "name": "中创智领",
+          "gain": 0.02871410736579283,
+          "volume_ratio_5": 1.7556089779719455,
+          "volume_ratio_60": 1.4600956152372009,
+          "amount_cny": 428955172.0,
+          "close": 16.48,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "603939",
+          "name": "益丰药房",
+          "gain": 0.0103719599427754,
+          "volume_ratio_5": 1.186150248322811,
+          "volume_ratio_60": 1.4831678147788825,
+          "amount_cny": 537014484.0,
+          "close": 28.25,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600285",
+          "name": "羚锐制药",
+          "gain": 0.006971340046475483,
+          "volume_ratio_5": 1.0566663146223085,
+          "volume_ratio_60": 1.3696030998753776,
+          "amount_cny": 393163181.0,
+          "close": 26.0,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600600",
+          "name": "青岛啤酒",
+          "gain": 0.002379738228794892,
+          "volume_ratio_5": 0.835662767653063,
+          "volume_ratio_60": 1.394508317366818,
+          "amount_cny": 492420658.0,
+          "close": 58.97,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        }
+      ],
+      "opening_gap_range": [
+        -0.03,
+        0.05
+      ],
+      "max_positions": 3,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "open"
+    }
+  }
+}
