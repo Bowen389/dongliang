@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-17",
+  "universe_size": 969,
+  "coverage": {
+    "scanned": 960,
+    "excluded": 2,
+    "inactive_or_missing_today": 0,
+    "missing_history": 1,
+    "excluded_inactive_history": 6,
+    "missing_history_details": [
+      {
+        "code": "002388",
+        "dates": [
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21"
+        ]
+      }
+    ]
+  },
+  "status": "partial",
+  "market_gate": {
+    "source": "Sina CSI300 daily",
+    "close": 3992.542,
+    "ma20": 4003.2378,
+    "allow": false
+  },
+  "strategies": {
+    "champion": {
+      "technical_candidates": [
+        {
+          "code": "603728",
+          "name": "鸣志电器",
+          "gain": 0.10008271298593874,
+          "volume_ratio_5": 2.478678216308813,
+          "volume_ratio_60": 2.7123619709451905,
+          "amount_cny": 1682734194.0,
+          "close": 66.5,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "next_open_watchlist": [],
+      "opening_gap_range": [
+        -0.04,
+        0.05
+      ],
+      "max_positions": 5,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "close"
+    },
+    "optimized_a": {
+      "technical_candidates": [
+        {
+          "code": "603728",
+          "name": "鸣志电器",
+          "gain": 0.10008271298593874,
+          "volume_ratio_5": 2.478678216308813,
+          "volume_ratio_60": 2.7123619709451905,
+          "amount_cny": 1682734194.0,
+          "close": 66.5,
+          "breakout": true,
+          "strength": 3,
+          "conditions": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603119",
+          "name": "浙江荣泰",
+          "gain": 0.012440047961630674,
+          "volume_ratio_5": 1.0928386810336603,
+          "volume_ratio_60": 1.9932777521198628,
+          "amount_cny": 2287597748.0,
+          "close": 67.55,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "603009",
+          "name": "北特科技",
+          "gain": 0.10000000000000009,
+          "volume_ratio_5": 0.7521122150038648,
+          "volume_ratio_60": 1.2948946024335404,
+          "amount_cny": 1173803616.0,
+          "close": 79.86,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "002881",
+          "name": "美格智能",
+          "gain": 0.09989780275932536,
+          "volume_ratio_5": 2.03075062812033,
+          "volume_ratio_60": 1.6357137611065438,
+          "amount_cny": 687648274.37,
+          "close": 43.05,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "000710",
+          "name": "贝瑞基因",
+          "gain": 0.07412060301507539,
+          "volume_ratio_5": 5.162431309503496,
+          "volume_ratio_60": 1.4472319111940632,
+          "amount_cny": 427065834.0,
+          "close": 8.55,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "000700",
+          "name": "模塑科技",
+          "gain": 0.07006726457399104,
+          "volume_ratio_5": 1.5329228852359102,
+          "volume_ratio_60": 1.3604216464185461,
+          "amount_cny": 1907375818.12,
+          "close": 19.09,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "000810",
+          "name": "创维数字",
+          "gain": 0.06767676767676756,
+          "volume_ratio_5": 2.8159172211178416,
+          "volume_ratio_60": 1.9239139787518174,
+          "amount_cny": 656611732.13,
+          "close": 10.57,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002364",
+          "name": "中恒电气",
+          "gain": 0.0672366886902449,
+          "volume_ratio_5": 2.5201855996296385,
+          "volume_ratio_60": 5.374654219168455,
+          "amount_cny": 2628453512.02,
+          "close": 27.46,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603997",
+          "name": "继峰股份",
+          "gain": 0.06432748538011701,
+          "volume_ratio_5": 3.783561738048747,
+          "volume_ratio_60": 2.6305002298335816,
+          "amount_cny": 794811497.0,
+          "close": 10.92,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603319",
+          "name": "美湖股份",
+          "gain": 0.064307078763709,
+          "volume_ratio_5": 2.340959930284359,
+          "volume_ratio_60": 2.7082362849907176,
+          "amount_cny": 782160180.0,
+          "close": 21.35,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002432",
+          "name": "九安医疗",
+          "gain": 0.0630820593920225,
+          "volume_ratio_5": 2.0913000346977095,
+          "volume_ratio_60": 3.8191117857027637,
+          "amount_cny": 4337105759.87,
+          "close": 60.5,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002249",
+          "name": "大洋电机",
+          "gain": 0.046407185628742686,
+          "volume_ratio_5": 2.4258665008730724,
+          "volume_ratio_60": 1.7948557124472115,
+          "amount_cny": 1246144517.5,
+          "close": 6.99,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603516",
+          "name": "淳中科技",
+          "gain": 0.03849499782514143,
+          "volume_ratio_5": 3.0441046495761293,
+          "volume_ratio_60": 2.4635562987657673,
+          "amount_cny": 830975030.0,
+          "close": 47.75,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600103",
+          "name": "青山纸业",
+          "gain": 0.037142857142857144,
+          "volume_ratio_5": 2.3246780784238785,
+          "volume_ratio_60": 2.36598901205847,
+          "amount_cny": 2035422696.0,
+          "close": 3.63,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        }
+      ],
+      "next_open_watchlist": [],
+      "opening_gap_range": [
+        -0.03,
+        0.05
+      ],
+      "max_positions": 3,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "open"
+    }
+  }
+}
