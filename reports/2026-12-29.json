@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-29",
+  "universe_size": 969,
+  "coverage": {
+    "scanned": 961,
+    "excluded": 2,
+    "inactive_or_missing_today": 1,
+    "missing_history": 1,
+    "excluded_inactive_history": 4,
+    "missing_history_details": [
+      {
+        "code": "002388",
+        "dates": [
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21"
+        ]
+      }
+    ]
+  },
+  "status": "partial",
+  "market_gate": {
+    "source": "Sina CSI300 daily",
+    "close": 3912.007,
+    "ma20": 3981.9048000000003,
+    "allow": false
+  },
+  "strategies": {
+    "champion": {
+      "technical_candidates": [],
+      "next_open_watchlist": [],
+      "opening_gap_range": [
+        -0.04,
+        0.05
+      ],
+      "max_positions": 5,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "close"
+    },
+    "optimized_a": {
+      "technical_candidates": [
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "gain": 0.10023529411764698,
+          "volume_ratio_5": 0.9801859034093754,
+          "volume_ratio_60": 3.0263691348511728,
+          "amount_cny": 2909324158.86,
+          "close": 23.38,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002439",
+          "name": "启明星辰",
+          "gain": 0.09999999999999987,
+          "volume_ratio_5": 0.7178806097399516,
+          "volume_ratio_60": 1.8032835451344995,
+          "amount_cny": 1621225491.78,
+          "close": 19.36,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "gain": 0.09978540772532196,
+          "volume_ratio_5": 1.5423791516813083,
+          "volume_ratio_60": 2.1717427163784677,
+          "amount_cny": 2276713056.53,
+          "close": 10.25,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002520",
+          "name": "日发精机",
+          "gain": 0.09962168978562436,
+          "volume_ratio_5": 1.8545202639042415,
+          "volume_ratio_60": 2.016772409692401,
+          "amount_cny": 1181830127.95,
+          "close": 8.72,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "601360",
+          "name": "三六零",
+          "gain": 0.06482465462274178,
+          "volume_ratio_5": 1.2879285953521327,
+          "volume_ratio_60": 3.8558863474994065,
+          "amount_cny": 4236307492.0,
+          "close": 10.02,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "code": "002142",
+          "name": "宁波银行",
+          "gain": 0.022528865108420337,
+          "volume_ratio_5": 2.0125953701311317,
+          "volume_ratio_60": 1.498696624196143,
+          "amount_cny": 1792156944.42,
+          "close": 36.31,
+          "breakout": true,
+          "strength": 2,
+          "conditions": [
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "code": "600271",
+          "name": "航天信息",
+          "gain": 0.10057471264367823,
+          "volume_ratio_5": 2.288345131208942,
+          "volume_ratio_60": 2.5782143581553516,
+          "amount_cny": 567493117.0,
+          "close": 7.66,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002611",
+          "name": "东方精工",
+          "gain": 0.07882534775888739,
+          "volume_ratio_5": 2.0155858207857196,
+          "volume_ratio_60": 1.7355396953443132,
+          "amount_cny": 820230354.24,
+          "close": 13.96,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "603138",
+          "name": "海量数据",
+          "gain": 0.07438016528925617,
+          "volume_ratio_5": 2.487083254549557,
+          "volume_ratio_60": 2.2029568941852946,
+          "amount_cny": 691795696.0,
+          "close": 15.6,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "000938",
+          "name": "紫光股份",
+          "gain": 0.07155477031802127,
+          "volume_ratio_5": 3.4611413449071344,
+          "volume_ratio_60": 1.7944636747255864,
+          "amount_cny": 4507731379.9,
+          "close": 24.26,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002585",
+          "name": "双星新材",
+          "gain": 0.04196816208393628,
+          "volume_ratio_5": 2.838812780899679,
+          "volume_ratio_60": 0.9109993815553343,
+          "amount_cny": 405436688.53,
+          "close": 7.2,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "605006",
+          "name": "山东玻纤",
+          "gain": 0.032618825722273925,
+          "volume_ratio_5": 5.086779298126131,
+          "volume_ratio_60": 2.2385082851124256,
+          "amount_cny": 530637984.0,
+          "close": 11.08,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "002522",
+          "name": "浙江众成",
+          "gain": 0.03239740820734349,
+          "volume_ratio_5": 3.9983771785820146,
+          "volume_ratio_60": 3.69405870677134,
+          "amount_cny": 439555742.91,
+          "close": 4.78,
+          "breakout": false,
+          "strength": 1,
+          "conditions": [
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "code": "600000",
+          "name": "浦发银行",
+          "gain": 0.024324324324324298,
+          "volume_ratio_5": 1.6040118387795126,
+          "volume_ratio_60": 1.2565752664822116,
+          "amount_cny": 1002190677.0,
+          "close": 11.37,
+          "breakout": true,
+          "strength": 1,
+          "conditions": [
+            false,
+            false,
+            true
+          ]
+        }
+      ],
+      "next_open_watchlist": [],
+      "opening_gap_range": [
+        -0.03,
+        0.05
+      ],
+      "max_positions": 3,
+      "exit_sessions_after_entry": 2,
+      "exit_basis": "open"
+    }
+  }
+}
